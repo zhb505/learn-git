@@ -1,4 +1,5 @@
 import threading
+from ipaddress import v4_int_to_packed
 from symtable import Class
 
 
@@ -119,6 +120,9 @@ from symtable import Class
 
 import time,os
 from multiprocessing import Process , Queue
+
+from pydantic.deprecated.class_validators import V1Validator
+
 li = ["张三","李四","王五","赵六"]
 def wdata(q1):
     for x in li:
@@ -142,6 +146,11 @@ if __name__ == "__main__":
     p2.join()ssss
 22222go
 ggg
-debug1.5
+xiaoming V1
 xiaoming v3
+xiaoming v4
 
+biandong2
+
+
+test V5
